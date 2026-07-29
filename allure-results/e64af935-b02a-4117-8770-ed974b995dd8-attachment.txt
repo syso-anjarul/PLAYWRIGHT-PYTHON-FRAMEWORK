@@ -1,0 +1,1 @@
+[32mINFO    [0m pages.BasePage:BasePage.py:15 navigating to the url-https://www.saucedemo.com/
