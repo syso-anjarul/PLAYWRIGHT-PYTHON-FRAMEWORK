@@ -11,6 +11,6 @@ def test_login_valid_credentials(login_page,log):
     # login_page.open("https://www.saucedemo.com/")
     login_page.open(test_data["url"])
     # login_page.login('standard_user','secret_sauce')
-    log.info('Url is opened.')
+    # log.info('Url is opened.')
     login_page.login(user_creds['user_name'],user_creds['pass_word'])
     
